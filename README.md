@@ -42,8 +42,12 @@ For my [Big Data capstone](https://credentials.edx.org/credentials/ec91a0bda4494
 
 ## Tools I use
 
-- **Frontend** — TypeScript, React, Next.js, Tailwind CSS
-- **Backend and integration** — Node.js, Python, REST APIs, Firebase, Docker
-- **Data and operations** — SQL, R, Power BI, Odoo, n8n
-
-Available for remote work in English, French, Arabic and Spanish.
+| Area | How I use the tools |
+| --- | --- |
+| Frontend | I build interfaces with TypeScript, JavaScript, React, Next.js and Tailwind CSS. I use MapLibre for shipment tracking and Three.js for the interactive gallery in my portfolio. |
+| Backend and APIs | I use Node.js, Python and REST APIs to connect applications, and Firebase for authentication and shared records. |
+| ERP and automation | I use Odoo for business workflows and n8n to route leads, update CRM records and automate follow-ups. |
+| AI and evaluation | I integrate language models into chatbots and assistants, design prompts and evaluate responses for accuracy and missing context. |
+| Data and machine learning | I clean and model data with SQL, Python and R, and use Apache Spark and Hadoop for larger datasets. |
+| Reporting | I build dashboards with Power BI, Tableau and Excel, and use Recharts to embed interactive charts in web apps. |
+| Testing and deployment | I use Git and GitHub for version control, GitHub Actions for automated checks, Docker for containers, and Vercel and AWS for deployment. |
